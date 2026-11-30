@@ -1,10 +1,10 @@
 class AppRoutes {
   AppRoutes._();
 
-  static final String uploadStudentPage= 'uploadStudentPage';
-  static final String uploadStudentPagePath = '/uploadStudentPage';
+  static const String uploadStudentPage= 'uploadStudentPage';
+  static const String uploadStudentPagePath = '/uploadStudentPage';
 
-  static final String viewAllStudentPagePath = '/viewAllStudentPage';
-  static final String viewAllStudentPage = 'viewAllStudentPage';
+  static const String viewAllStudentPagePath = '/viewAllStudentPage';
+  static const String viewAllStudentPage = 'viewAllStudentPage';
   
 }
